@@ -109,6 +109,17 @@
       {
         "ref": "GM-6900XG",
         "price_jpy": 39600
+      },
+      {
+        "ref": "GW-9503KJ",
+        "price_jpy": 64900
+      },
+      {
+        "ref": "GW-9500",
+        "price_jpy": 66000
+      },
+      {
+        "ref": "GM-2110HDN"
       }
     ],
     "conditions": [],
@@ -130,12 +141,17 @@
       {
         "name": "CASIO ニュースリリース",
         "url": "https://www.casio.co.jp/release/2026/1112-gm-6900xg/"
+      },
+      {
+        "name": "Watch LIFE NEWS",
+        "url": "https://www.powerwatch.jp/2026/11/29/gshock-83/?utm_source=rss&utm_medium=rss&utm_campaign=gshock-83"
       }
     ],
     "notified": false,
     "reminded": [],
     "created_at": "2026-11-19T09:19:31+09:00",
-    "release_at": "2026-11-27"
+    "release_at": "2026-11-27",
+    "preorder_start": "2026-12-01"
   },
   {
     "id": "wm-timex-2026",
@@ -290,5 +306,34 @@
     "notified": false,
     "reminded": [],
     "created_at": "2026-11-27T13:40:06+09:00"
+  },
+  {
+    "id": "769e50e4-g-shock-dw-5600ssh-2026",
+    "watch_brand": "G-SHOCK",
+    "partner_brand": "かっこいい×かわいい",
+    "title": "かっこいい×かわいい × G-SHOCK DW-5600SSH DW-5600RBG",
+    "summary": "かっこいい×かわいいとG-SHOCKのコラボです。DW-5600SSH、DW-5600RBG、19,250円から。発売は11月29日（日）・時刻は出典で確認。",
+    "models": [
+      {
+        "ref": "DW-5600SSH",
+        "price_jpy": 19250
+      },
+      {
+        "ref": "DW-5600RBG",
+        "price_jpy": 19800
+      }
+    ],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Watch LIFE NEWS",
+        "url": "https://www.powerwatch.jp/2026/11/29/unisex-78/?utm_source=rss&utm_medium=rss&utm_campaign=unisex-78"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-11-30T12:52:42+09:00",
+    "release_at": "2026-11-29"
   }
 ]

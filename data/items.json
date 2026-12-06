@@ -208,7 +208,8 @@
         "ref": "GAC-2500"
       },
       {
-        "ref": "DW-6900MTM"
+        "ref": "DW-6900MTM",
+        "price_jpy": 65780
       }
     ],
     "conditions": [],
@@ -229,6 +230,10 @@
       {
         "name": "FASHIONSNAP",
         "url": "https://www.fashionsnap.com/article/2026-11-27/gshock-hidden/"
+      },
+      {
+        "name": "Watch LIFE NEWS",
+        "url": "https://www.powerwatch.jp/2026/12/06/seiko-336/?utm_source=rss&utm_medium=rss&utm_campaign=seiko-336"
       }
     ],
     "notified": false,

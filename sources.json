@@ -40,5 +40,49 @@
     "type": "rss",
     "url": "https://www.wwdjapan.com/feed",
     "max_items": 40
+  },
+  {
+    "name": "ギズモード",
+    "type": "rss",
+    "url": "https://www.gizmodo.jp/feed/index.xml",
+    "max_items": 30
+  },
+  {
+    "name": "HOUYHNHNM",
+    "type": "rss",
+    "url": "https://www.houyhnhnm.jp/feed",
+    "max_items": 20
+  },
+  {
+    "name": "GQ JAPAN",
+    "type": "rss",
+    "url": "https://www.gqjapan.jp/feeds",
+    "max_items": 40
+  },
+  {
+    "name": "VOGUE JAPAN",
+    "type": "rss",
+    "url": "https://www.vogue.co.jp/feed/rss",
+    "max_items": 30
+  },
+  {
+    "name": "Men's Non-no",
+    "type": "rss",
+    "url": "https://www.mensnonno.jp/feed/",
+    "max_items": 20
+  },
+  {
+    "name": "ELLE",
+    "type": "rss",
+    "url": "https://www.elle.com/jp/rss/all.xml",
+    "max_items": 30
+  },
+  {
+    "name": "Googleニュース",
+    "type": "google",
+    "query": "(\"G-SHOCK\" OR \"BABY-G\" OR TIMEX OR タイメックス OR セイコー OR シチズン OR カシオ OR CASIO OR オシアナス OR プロトレック) (コラボ OR コラボレーション OR 別注 OR 抽選)",
+    "max_items": 80,
+    "fresh_days": 21,
+    "need_release_word": true
   }
 ]

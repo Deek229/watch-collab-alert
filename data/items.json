@@ -34,6 +34,14 @@
       {
         "name": "A.P.C. Journal",
         "url": "https://www.apcjp.com/jpn/journal/a-p-c-x-casio-の販売について"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzWnUyeGZwdFRRTFhUb0ZmeEluWUNqcVNwNzJXd25XelFEYnQxQlp1QmM1emFpcG4temFoc2dMVFlQZWpzN25wTmlod3lndjBJb1dpOVdFZmNTcFNDZGxRb250ay1tbTNHMUJWQUQtMGNKNXVpanl2Qkw2ZHRWdUE?oc=5"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQWc2MWdyT0VqaHlvMlRzOFc2Qll1TGtHSENrLXpxMzl1TlRZUXY4VGxvdEthRDlxNE1kQVNmSVRpNnlJNnhaTENtLXFQbWtEYTg0YnJwZlRVN0xfRjQyUWV2bTMxc09LYU9iYzhETVFuQWRGY19FQ1RjaWxGQjlMOE9yLWFMZWxvd19TNnpR?oc=5"
       }
     ],
     "notified": true,
@@ -166,5 +174,204 @@
     "notified": false,
     "reminded": [],
     "created_at": "2026-11-19T09:19:32+09:00"
+  },
+  {
+    "id": "59c58b02-seiko-2026",
+    "watch_brand": "SEIKO",
+    "partner_brand": "ハローキティ",
+    "title": "ハローキティ × SEIKO",
+    "summary": "ハローキティとSEIKOのコラボです。65,780円。",
+    "models": [
+      {
+        "ref": "",
+        "price_jpy": 65780,
+        "detail": "出典に書かれた価格"
+      }
+    ],
+    "conditions": [
+      "限定5000本。発送は2027年1月中旬からの予定です"
+    ],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Watch LIFE NEWS",
+        "url": "https://www.powerwatch.jp/2026/12/06/seiko-336/?utm_source=rss&utm_medium=rss&utm_campaign=seiko-336"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-12-07T18:17:20+09:00"
+  },
+  {
+    "id": "fender-timex-twg068900-2026",
+    "watch_brand": "TIMEX",
+    "partner_brand": "Fender",
+    "title": "Fender × TIMEX TWG068900",
+    "summary": "FenderとTIMEXのコラボです。TWG068900、52,800円。発売は12月4日（金）・時刻は出典で確認。",
+    "models": [
+      {
+        "ref": "TWG068900",
+        "price_jpy": 52800
+      }
+    ],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Watch LIFE NEWS",
+        "url": "https://www.powerwatch.jp/2026/12/04/timex-69/?utm_source=rss&utm_medium=rss&utm_campaign=timex-69"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zaHBYbW15RlBJR1NId3doMnM1ZUg3R1JmUFFKMUlSZ2tldVBaNmhxdEJZYU8zYjYwTHZJYlJGTzN3R3JXLWJKN181TFBzS01peWpoZlIyMmloRWVq?oc=5"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTzV1ZjJsYXhPTTZTcklwZFZuZ2Y1YlJjUDFRTERBWkhVTHhuenE1bG54cTdFYXp3RERJUndLV01zYXdkYlQtS3NSdl9OS2FVYUhzaExSTWFBOHUtbjFvNW9BNDFXNUFXYnZCMmtrdlpyeEhpZUZ6UF8yWGZhdEdzNDlMak5Bc01oRzdMcmVR?oc=5"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCMkFETVFEdDQ3cjlaTHRibEg3SU5hdzJIMVI1NklYRThUTnN0emZfQktHdzdjY3NPYmIzT0Y5UnoyYktJbHJHYmdaLUFPR3JwUFVlLVIwSFZUZw?oc=5"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-12-07T18:17:21+09:00",
+    "release_at": "2026-12-04"
+  },
+  {
+    "id": "j-crew-timex-2026",
+    "watch_brand": "TIMEX",
+    "partner_brand": "J.Crew",
+    "title": "J.Crew × TIMEX",
+    "summary": "J.CrewとTIMEXのコラボです。発売は12月3日（木）・時刻は出典で確認。",
+    "models": [],
+    "conditions": [],
+    "channels": [
+      {
+        "name": "公式サイト",
+        "url": "https://timex.com/"
+      }
+    ],
+    "sources": [
+      {
+        "name": "HODINKEE JP",
+        "url": "https://hodinkee.jp/articles/j-crew-and-timex-team-up-for-their-second-collaboration"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQWp2SHh3R3lmQzJyS0RaemQ5b01iWGp0cVNUVFRxNEdNUUlncXBDQUJFN0xFRURfT0ItVVNhMGozSHlVdWdWSWM4VzhqU1g2WnVHN1lCVTFjbWJZUG5zNDJ5MDQ1cTFGX0p3Um5tZWpRQzJjbk5vNHRRT1VtYVJ6b2JYbmprdktBSFJ5LQ?oc=5"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-12-07T18:17:21+09:00",
+    "release_at": "2026-12-03"
+  },
+  {
+    "id": "j-g-shock-gm-5600jb-2026",
+    "watch_brand": "G-SHOCK",
+    "partner_brand": "J・バルヴィン",
+    "title": "J・バルヴィン × G-SHOCK GM-5600JB",
+    "summary": "J・バルヴィンとG-SHOCKのコラボです。GM-5600JB。",
+    "models": [
+      {
+        "ref": "GM-5600JB"
+      }
+    ],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xRDNHWGZyQ3N6Y0tZaF9GV3JyWGE2TGxPWUJFaXp6ZnZtOEVfbHpVZTZhVnlxLVRSNTV2QnlsY01aVUtrLVVQSjc1S1V5cS1hQmxKWDd2Zk1FbHBWNk1n?oc=5"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-12-07T18:17:23+09:00"
+  },
+  {
+    "id": "47642508-g-shock-2026",
+    "watch_brand": "G-SHOCK",
+    "partner_brand": "チャールズ・ダーウィン財団",
+    "title": "チャールズ・ダーウィン財団 × G-SHOCK",
+    "summary": "チャールズ・ダーウィン財団とG-SHOCKのコラボです。",
+    "models": [],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPamVwTm9IS2ctRDJKQW8tLUlKb01ROTVxSHlibnBseVdISnVLMFg3S0RaajZsQUo3bnZlYUwzNzRiV0o4RnBOY2NsYzQ5U21PTnlkUGFVNkpxUlVjTjRYcmZubmZjM25FWFVFYXlUc3lud3N2OVRiWmZ2NzY5ZUd0ZVFJNjBwM0d0THNCcEdn?oc=5"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56NkU1S2FVc0RRY0c2a2JxQ1lCMkRpeUtvNXZUa0F4bUNlTkc0akowVVltVDFDSWJVMmRkUHYtdzNLTXFrdjU5cTVMeDhqdjFHRmZPMkJsTkdMRHM?oc=5"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-12-07T18:17:24+09:00"
+  },
+  {
+    "id": "hidden-g-shock-gm-2110hdn-2026",
+    "watch_brand": "G-SHOCK",
+    "partner_brand": "HIDDEN",
+    "title": "HIDDEN × G-SHOCK GM-2110HDN",
+    "summary": "HIDDENとG-SHOCKのコラボです。GM-2110HDN。",
+    "models": [
+      {
+        "ref": "GM-2110HDN"
+      }
+    ],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1FT1kxb3lGVHRBV1N0TUV4WG5fbHRDVXZ5SExzc3pEZzlKQXJqUk5xc25rYmk3bTdsbUJNT29xb3lhRXZHVG5qUFJBYndoRzZ2UjVQNlpPd3RJZHVqVDc4bWktb2Zqc0hMNXBjVXNR?oc=5"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZODhyaUFqTlZ2b1lNUUk4eS1hbVNscC1GdlBGcXhKOUcwZGxsc3FtTWNvQkNnY05xaFUtSmZtZzVubEU1bTdoU05sRThEMDRtUkNhclRlVTRsRzFKRW1HYjd2Q2tOWS1ST3NfaW9GRnA5OHl6andOYWtWclZZUmc?oc=5"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVkVLZHNnYjJQel9YR0xRa00wZDIwemRwTkVYclhVcHNVb2hQYU1hUjFHc1p1bUxsLTNKM0RRZGppMEpBbVpoamlPWG91a0cxZk03SHlkeHdpd0lOUjBGN0REbjFpY2ljRmd0aFFRSllISGlYcGE2OHgtZFpZa2d5cFVUNThfdG9RLVdXR21YRXoyWm9oUFdYM0tB?oc=5"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-12-07T18:17:25+09:00"
+  },
+  {
+    "id": "hotei-g-shock-gm-5600ht26-2026",
+    "watch_brand": "G-SHOCK",
+    "partner_brand": "布袋寅泰",
+    "title": "布袋寅泰 × G-SHOCK GM-5600HT26-1JR",
+    "summary": "布袋寅泰とG-SHOCKの第4弾、GM-5600HT26-1JRです。36,300円。カシオオンラインの抽選受付は12月1日10:00から12月7日正午までで、結果は12月17日の夕方以降です。",
+    "models": [
+      {
+        "ref": "GM-5600HT26-1JR",
+        "price_jpy": 36300
+      }
+    ],
+    "conditions": [],
+    "channels": [
+      {
+        "name": "カシオの抽選ページ",
+        "url": "https://www.casio.com/jp/online-store/lottery/GM-5600HT26/"
+      }
+    ],
+    "sources": [
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XVGZudldvVmFvZlBvUGlfdkRmd2lnZWtYUjRiaGdDRlhNcmlPTUFfUURudHBNcHRJREFjUTZtXzcydVJGUjNTUTB2Z2xCcGIwNXhmN2VFRVRkTEVyZzY4bkNJdlhaU1pQOTIxRDNlS0hteWxGLUwtY2Z4eHc2VGs?oc=5"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-12-07T18:17:25+09:00"
   }
 ]

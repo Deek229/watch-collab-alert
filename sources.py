@@ -7,6 +7,7 @@ import html
 import json
 import re
 import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -55,12 +56,17 @@ def rss_candidates(source: dict) -> list[dict]:
         if not title or not link:
             continue
         published = (item.findtext("pubDate") or item.findtext("{http://purl.org/dc/elements/1.1/}date") or "").strip()
+        description = item.findtext("description") or ""
+        description = " ".join(re.sub(r"<[^>]+>", " ", html.unescape(description)).split())
         found.append(
             {
                 "title": html.unescape(title),
                 "url": link,
                 "source": source["name"],
                 "published": published,
+                "summary": description[:1500],
+                "fresh_days": source.get("fresh_days"),
+                "need_release_word": bool(source.get("need_release_word")),
             }
         )
     return found
@@ -83,12 +89,20 @@ def html_candidates(source: dict) -> list[dict]:
     return found
 
 
+def google_news_url(query: str) -> str:
+    return "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+        {"q": query, "hl": "ja", "gl": "JP", "ceid": "JP:ja"}
+    )
+
+
 def collect_candidates() -> list[dict]:
     gathered: list[dict] = []
     seen: set[str] = set()
     for source in load_sources():
         try:
-            if source["type"] == "rss":
+            if source["type"] == "google":
+                rows = rss_candidates({**source, "url": google_news_url(source["query"])})
+            elif source["type"] == "rss":
                 rows = rss_candidates(source)
             elif source["type"] == "html":
                 rows = html_candidates(source)

@@ -8,7 +8,7 @@ import re
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
-from filter import normalize, partner_brand, watch_brand
+from filter import normalize, partner_from_title, watch_brand
 
 JST = ZoneInfo("Asia/Tokyo")
 
@@ -182,21 +182,44 @@ def find_prices(text: str) -> list[int]:
     return unique[:4]
 
 
-def find_models(text: str) -> list[str]:
+GSHOCK_REF = re.compile(
+    r"^(?:GMW|GST|MRG|GMA|GMD|GM|GA|GB|GW|DW|GD|GX|GLS|AWG|MTG|BGA|BGD|MSG|BLX)-",
+    re.I,
+)
+
+
+def model_fits(ref: str, watch: str | None) -> bool:
+    gshock = GSHOCK_REF.match(ref) is not None or re.match(r"^[ADGM][A-Z]{0,3}-", ref) is not None
+    if watch in {"G-SHOCK", "BABY-G"}:
+        return gshock
+    if watch in {"TIMEX", "SEIKO", "CITIZEN", "HAMILTON", "TISSOT", "SWATCH", "ORIENT"}:
+        return not gshock
+    return True
+
+
+def find_models(text: str, watch: str | None = None) -> list[str]:
     models: list[str] = []
-    for match in MODEL_RE.finditer(normalize(text)):
+    normalized = normalize(text)
+    for match in MODEL_RE.finditer(normalized):
         ref = match.group(1)
-        if ref not in models:
+        if ref not in models and model_fits(ref, watch):
+            models.append(ref)
+    for match in re.finditer(r"Ref\.?\s*([A-Z]{2,5}\d{3,8}[A-Z0-9]*)", normalized, re.I):
+        ref = match.group(1).upper()
+        if ref not in models and model_fits(ref, watch):
             models.append(ref)
     return models[:4]
 
 
 def guess_partner(text: str, watch: str | None) -> str | None:
-    named = partner_brand(text)
+    named = partner_from_title(text)
     if named and named.casefold() not in (watch or "").casefold():
         return _pretty_partner(named)
     for match in QUOTED_RE.finditer(text):
         quoted = match.group(1).strip()
+        window = text[max(0, match.start() - 12) : match.end() + 24]
+        if "コラボ" not in window and "×" not in window and "ｘ" not in window:
+            continue
         if watch_brand(quoted) or len(quoted) < 1:
             continue
         if quoted.casefold() in {"g-shock", "baby-g", "casio", "seiko"}:
@@ -218,6 +241,8 @@ def _pretty_partner(name: str) -> str:
         "エックスジー": "XG",
         "マルジェラ": "MM6 Maison Margiela",
         "Margiela": "MM6 Maison Margiela",
+        "フェンダー": "Fender",
+        "HIDDEN.NY": "HIDDEN",
     }
     return table.get(name, name)
 
@@ -270,10 +295,10 @@ def parse_release(raw_html: str, page_url: str, title: str, published: str | Non
     dates = find_dates(combined, year)
     if "release" in dates:
         dates["release_at"] = dates.pop("release")
-    models = find_models(combined)
-    prices = find_prices(text[:4000])
     watch = watch_brand(heading) or watch_brand(combined)
     partner = guess_partner(heading, watch) or guess_partner(text[:1200], watch)
+    models = find_models(heading + "\n" + text[:1800], watch)
+    prices = find_prices(text[:1800])
     paired = []
     for index, ref in enumerate(models):
         entry: dict[str, object] = {"ref": ref}

@@ -25,7 +25,7 @@ jobs:
       - name: 新しい告知を確認
         env:
           SITE_URL: https://deek229.github.io/watch-collab-alert/
-          MAX_FETCH: "8"
+          MAX_FETCH: "16"
           SEND_MAIL: "0"
         run: python check.py
       - name: サイトへ反映

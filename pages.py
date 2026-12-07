@@ -364,7 +364,7 @@ def render_index(items: list[dict], now: datetime) -> str:
     </header>
     {"".join(sections)}
     <footer>
-      <p>掲載 {count}件。新しい告知は、決めたニュース一覧を1日1回確認して足しています。</p>
+      <p>掲載 {count}件。新しい告知は、時計コラボを出すニュースを毎朝1回確認して足しています。</p>
       <p>発売日や予約条件は変わることがあります。買う前に、リンク先の最新案内を見てください。</p>
       <p><a href="feed.xml">更新フィード</a></p>
     </footer>
@@ -423,5 +423,9 @@ def build_site(items: list[dict], now: datetime | None = None, site_url: str = "
     (DOCS / "index.html").write_text(render_index(items, now), encoding="utf-8")
     for item in items:
         (DOCS / "items" / f"{item['id']}.html").write_text(render_detail(item, now), encoding="utf-8")
+    keep = {f"{item['id']}.html" for item in items}
+    for path in (DOCS / "items").glob("*.html"):
+        if path.name not in keep:
+            path.unlink()
     if site_url:
         (DOCS / "feed.xml").write_text(render_feed(items, site_url), encoding="utf-8")

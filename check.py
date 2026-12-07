@@ -11,6 +11,7 @@ import time
 import unicodedata
 import urllib.error
 from datetime import datetime
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 from filter import is_collab_title, normalize
@@ -22,6 +23,9 @@ ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 ITEMS_PATH = DATA / "items.json"
 SEEN_PATH = DATA / "seen_urls.json"
+
+RELEASE_WORDS = ("発売", "予約", "抽選", "登場", "発表", "販売", "受注", "受付", "解禁")
+TITLE_SUFFIX = re.compile(r"\s+[-|｜]\s+\S.{1,50}$")
 
 PARTNER_SLUG = {
     "A.P.C.": "apc",
@@ -154,6 +158,50 @@ def build_record(candidate: dict, parsed: dict) -> dict | None:
     return record
 
 
+def clean_title(title: str) -> str:
+    text = normalize(title)
+    for _ in range(2):
+        text = TITLE_SUFFIX.sub("", text)
+        text = re.sub(r"[（(][^（）()]{2,40}[）)]$", "", text).strip()
+    return text.strip()
+
+
+def title_date_is_old(title: str, now: datetime) -> bool:
+    found: list[datetime] = []
+    for match in re.finditer(r"(?:(20\d{2})年)?(\d{1,2})月(\d{1,2})日", title):
+        year = int(match.group(1) or now.year)
+        month, day = int(match.group(2)), int(match.group(3))
+        try:
+            found.append(datetime(year, month, day, tzinfo=JST))
+        except ValueError:
+            continue
+    for match in re.finditer(r"(?<!\d)(\d{1,2})/(\d{1,2})(?!\d)", title):
+        month, day = int(match.group(1)), int(match.group(2))
+        if not (1 <= month <= 12 and 1 <= day <= 31):
+            continue
+        try:
+            found.append(datetime(now.year, month, day, tzinfo=JST))
+        except ValueError:
+            continue
+    if not found:
+        return False
+    return (now - max(found)).days > 45
+
+
+def is_stale(candidate: dict, now: datetime) -> bool:
+    days = candidate.get("fresh_days")
+    published = candidate.get("published") or ""
+    if not days or not published:
+        return False
+    try:
+        when = parsedate_to_datetime(published)
+    except (TypeError, ValueError, IndexError, OverflowError):
+        return False
+    if when.tzinfo is None:
+        when = when.replace(tzinfo=JST)
+    return (now - when.astimezone(JST)).days > int(days)
+
+
 def find_existing(items: list[dict], record: dict) -> dict | None:
     refs = {model["ref"].upper() for model in record.get("models") or [] if model.get("ref")}
     source_urls = {source["url"] for source in record.get("sources") or []}
@@ -163,6 +211,11 @@ def find_existing(items: list[dict], record: dict) -> dict | None:
             return old
         old_urls = {source["url"] for source in old.get("sources") or []}
         if source_urls & old_urls:
+            return old
+    if refs:
+        return None
+    for old in items:
+        if old.get("partner_brand") == record.get("partner_brand") and old.get("watch_brand") == record.get("watch_brand"):
             return old
     return None
 
@@ -207,19 +260,26 @@ def run() -> None:
     changed = False
     fresh: list[dict] = []
     fetched = 0
-    limit = int(os.environ.get("MAX_FETCH") or "8")
+    limit = int(os.environ.get("MAX_FETCH") or "16")
     for candidate in collect_candidates():
-        title = normalize(candidate["title"])
-        if candidate["url"] in seen or not is_collab_title(title):
+        title = clean_title(candidate["title"])
+        if candidate["url"] in seen or is_stale(candidate, now) or not is_collab_title(title):
+            continue
+        if candidate.get("fresh_days") and title_date_is_old(title, now):
+            continue
+        if candidate.get("need_release_word") and not any(word in title for word in RELEASE_WORDS):
             continue
         if fetched >= limit:
             print("今回の確認はここまで。残りは次回見ます。")
             break
-        try:
-            page = fetch_text(candidate["url"])
-        except (urllib.error.URLError, TimeoutError, OSError) as error:
-            print(f"ページを開けませんでした: {candidate['url']} ({error})")
-            continue
+        if "news.google.com" in candidate["url"]:
+            page = candidate.get("summary") or title
+        else:
+            try:
+                page = fetch_text(candidate["url"])
+            except (urllib.error.URLError, TimeoutError, OSError) as error:
+                print(f"ページを開けませんでした: {candidate['url']} ({error})")
+                continue
         seen.add(candidate["url"])
         fetched += 1
         changed = True

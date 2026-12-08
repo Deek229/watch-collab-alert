@@ -196,6 +196,10 @@
       {
         "name": "Watch LIFE NEWS",
         "url": "https://www.powerwatch.jp/2026/12/06/seiko-336/?utm_source=rss&utm_medium=rss&utm_campaign=seiko-336"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqSG5JZWN2ajd3akdaNlBJUi1CX2RnZzItbWJ6dHAtcmtpOU0zNlhWLXZyTjlJMWZiZXZUVnU0MXdaLUNrOERuNzhvWDVaZGllRUh5cm5BdGt0ZVNzY2ZZTVpn?oc=5"
       }
     ],
     "notified": false,

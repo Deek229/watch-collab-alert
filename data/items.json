@@ -236,6 +236,10 @@
       {
         "name": "Googleニュース",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCMkFETVFEdDQ3cjlaTHRibEg3SU5hdzJIMVI1NklYRThUTnN0emZfQktHdzdjY3NPYmIzT0Y5UnoyYktJbHJHYmdaLUFPR3JwUFVlLVIwSFZUZw?oc=5"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxQWh3ci1XM1J3VC02T25KUGlOR1NCZEhyZEtCTEZVR3FEWE1QZTRsZGtkQmtDYWRlbVVCZXo1aF83MkJqZDVHM0F5dXlWalI0czBNZFpGV085Zw?oc=5"
       }
     ],
     "notified": false,
@@ -343,6 +347,10 @@
       {
         "name": "Googleニュース",
         "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVkVLZHNnYjJQel9YR0xRa00wZDIwemRwTkVYclhVcHNVb2hQYU1hUjFHc1p1bUxsLTNKM0RRZGppMEpBbVpoamlPWG91a0cxZk03SHlkeHdpd0lOUjBGN0REbjFpY2ljRmd0aFFRSllISGlYcGE2OHgtZFpZa2d5cFVUNThfdG9RLVdXR21YRXoyWm9oUFdYM0tB?oc=5"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rWDZrUWE0aElBUG1pRzctX2xkajNKRUppUGIwSGdYQ0RzMjItTTZYSHkwdjJhQXBGZG9aQ0JhU01QUGlMcklKVDd4RkUyRDFHVkNPS3l6aHlrUTVs?oc=5"
       }
     ],
     "notified": false,
@@ -377,5 +385,32 @@
     "notified": false,
     "reminded": [],
     "created_at": "2026-12-07T18:17:25+09:00"
+  },
+  {
+    "id": "e5746739-swatch-2026",
+    "watch_brand": "SWATCH",
+    "partner_brand": "オメガ",
+    "title": "オメガ × SWATCH",
+    "summary": "オメガとSWATCHのコラボです。63,800円。発売は12月8日（火）・時刻は出典で確認。",
+    "models": [
+      {
+        "ref": "",
+        "price_jpy": 63800,
+        "detail": "出典に書かれた価格"
+      }
+    ],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Watch LIFE NEWS",
+        "url": "https://www.powerwatch.jp/2026/12/08/omegaswatch-9/?utm_source=rss&utm_medium=rss&utm_campaign=omegaswatch-9"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-12-09T16:23:30+09:00",
+    "preorder_end": "2026-03-20",
+    "release_at": "2026-12-08"
   }
 ]

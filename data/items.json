@@ -307,7 +307,12 @@
     "summary": "チャールズ・ダーウィン財団とG-SHOCKのコラボです。",
     "models": [],
     "conditions": [],
-    "channels": [],
+    "channels": [
+      {
+        "name": "公式の商品ページ",
+        "url": "https://gshock.casio.com/jp/?utm_source=gemini"
+      }
+    ],
     "sources": [
       {
         "name": "Googleニュース",
@@ -316,6 +321,10 @@
       {
         "name": "Googleニュース",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56NkU1S2FVc0RRY0c2a2JxQ1lCMkRpeUtvNXZUa0F4bUNlTkc0akowVVltVDFDSWJVMmRkUHYtdzNLTXFrdjU5cTVMeDhqdjFHRmZPMkJsTkdMRHM?oc=5"
+      },
+      {
+        "name": "WATCHNAVI",
+        "url": "https://watchnavi.getnavi.jp/topics/164683"
       }
     ],
     "notified": false,

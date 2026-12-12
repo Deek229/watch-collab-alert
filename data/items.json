@@ -469,5 +469,37 @@
     "notified": false,
     "reminded": [],
     "created_at": "2026-12-11T20:52:18+09:00"
+  },
+  {
+    "id": "hidden-g-shock-gm-2100-2026",
+    "watch_brand": "G-SHOCK",
+    "partner_brand": "HIDDEN",
+    "title": "HIDDEN × G-SHOCK GM-2100",
+    "summary": "HIDDENとG-SHOCKのコラボです。GM-2100。",
+    "models": [
+      {
+        "ref": "GM-2100"
+      }
+    ],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HRmZaX2QwbHlxRXkyb2dZejBBUHdOdFdDZkgwQ3BqQ213UHYtUmhqZmt1aXh3WFRoNWl5U0hwZGJKV0dJVUxLZUNhY09rUEJaZFkzOEFZOHIwWm1VTlo0?oc=5"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBEd2lzQzA3SVJITGUwaE92elY2VWlqaDhib2huS0ZZTmZoUzVyUU9vSXhZNFZLNHl1Vm03VUl1ajlTMHNNdFZJbzhTcDREejJkWmFyczJfYUQ2dWVkS1E?oc=5"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtNFRwWGx0Z29KZ1RJUm1aajJzWkpFYTY3M0dPMVdFeHdtRmxQX0RxYTVyMEkxdVNUWEI3YU85bkstcjBtTXJXMi1WVmNRRV92OEVvX19EZUtQcUdISVc4?oc=5"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-12-12T21:02:52+09:00",
+    "release_at": "2026-12-12"
   }
 ]

@@ -393,6 +393,10 @@
       {
         "name": "Googleニュース",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XVGZudldvVmFvZlBvUGlfdkRmd2lnZWtYUjRiaGdDRlhNcmlPTUFfUURudHBNcHRJREFjUTZtXzcydVJGUjNTUTB2Z2xCcGIwNXhmN2VFRVRkTEVyZzY4bkNJdlhaU1pQOTIxRDNlS0hteWxGLUwtY2Z4eHc2VGs?oc=5"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQc29mTmJSclVBaWVzV2NObnd2dXVlVEVMbFJnYnNsdG9sS1hWalVtUjFqZ04zeXZFZllwdUR1Y3dOdlZ6STl0ajlaWW1PRXBLR2lTb3JSWnI2eHBMNmhIY1F2X3lZdTdmazJHdkhPQ2x5QQ?oc=5"
       }
     ],
     "notified": false,
@@ -495,11 +499,59 @@
       {
         "name": "Googleニュース",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtNFRwWGx0Z29KZ1RJUm1aajJzWkpFYTY3M0dPMVdFeHdtRmxQX0RxYTVyMEkxdVNUWEI3YU85bkstcjBtTXJXMi1WVmNRRV92OEVvX19EZUtQcUdISVc4?oc=5"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51UFBQMmhXQmZWUDd6ZUNsWWRBYmJnOWNuVzFZcTIwcHlfc0tzQ2RUMVBSYnljRTF6aGZCSV9ydkJ5OWU2NVZWUUZ6M1dqWXJZN01yaW0zZWRlOWh5Z1hDWtIBZkFVX3lxTE4wY1QwdFBqYVhSOGp4M2d0bUQyVk5kRndRbWRCVVN4Y2M2NTVyT3NBNzBJUzBldWlHcVdZZkFUUTh6eWlxQkdyN1VrdUdHN0RQUDlhMzFkUzRRV0V4dTZDTkNPWF9BUQ?oc=5"
       }
     ],
     "notified": false,
     "reminded": [],
     "created_at": "2026-12-12T21:02:52+09:00",
     "release_at": "2026-12-12"
+  },
+  {
+    "id": "717a38e4-seiko-2026",
+    "watch_brand": "SEIKO",
+    "partner_brand": "スカイライン",
+    "title": "スカイライン × SEIKO",
+    "summary": "スカイラインとSEIKOのコラボです。363,000円。",
+    "models": [
+      {
+        "ref": "",
+        "price_jpy": 363000,
+        "detail": "出典に書かれた価格"
+      }
+    ],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Watch LIFE NEWS",
+        "url": "https://www.powerwatch.jp/2026/12/13/bellmatic_skyline_yk/?utm_source=rss&utm_medium=rss&utm_campaign=bellmatic_skyline_yk"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-12-13T18:52:18+09:00"
+  },
+  {
+    "id": "hock-g-shock-2026",
+    "watch_brand": "G-SHOCK",
+    "partner_brand": "HOCKがチャールズ・ダーウィン財団",
+    "title": "HOCKがチャールズ・ダーウィン財団 × G-SHOCK",
+    "summary": "HOCKがチャールズ・ダーウィン財団とG-SHOCKのコラボです。",
+    "models": [],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uendobmVGMHE0WU9FeGpWVGE2RDdRSjBNRmg1ZXZMeXlPUko0WnpUQy1jZXVIU0FBYURINU5KY2JBOHRhajQ3QnFVZ0FYejA5?oc=5"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-12-13T18:52:19+09:00"
   }
 ]

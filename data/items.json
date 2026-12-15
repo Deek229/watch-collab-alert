@@ -42,6 +42,10 @@
       {
         "name": "Googleニュース",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQWc2MWdyT0VqaHlvMlRzOFc2Qll1TGtHSENrLXpxMzl1TlRZUXY4VGxvdEthRDlxNE1kQVNmSVRpNnlJNnhaTENtLXFQbWtEYTg0YnJwZlRVN0xfRjQyUWV2bTMxc09LYU9iYzhETVFuQWRGY19FQ1RjaWxGQjlMOE9yLWFMZWxvd19TNnpR?oc=5"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOGt0MEdKbHA4SzhXVmt1UWJjR21HUi1pWW5UVHJ6MGZmWWJTeUIweE1CaGZZUlktWHEwb0R6RzZreW9NR0pfcDRuRGgyQ3pTTDRraDhOTFNXX01GX1ByVEU3cVF5dzI5M0hnSjl5WF9aOVJrTWcxbEJZV3RhREFBNk9vVWU3akNnQzhRODBVa3hMa014ZjdnZkxabHA3a1d0WXRHX08zUGkzNHFKZTdtaHJIUlc0ZWdMYTFWRm1vQ2tpMDJxa3k1ejhMMkc?oc=5"
       }
     ],
     "notified": true,
@@ -572,5 +576,63 @@
     "notified": false,
     "reminded": [],
     "created_at": "2026-12-14T19:22:34+09:00"
+  },
+  {
+    "id": "654378df-citizen-2026",
+    "watch_brand": "CITIZEN",
+    "partner_brand": "グリンチ\"",
+    "title": "グリンチ\" × CITIZEN",
+    "summary": "グリンチ\"とCITIZENのコラボです。69,300円。",
+    "models": [
+      {
+        "ref": "",
+        "price_jpy": 69300,
+        "detail": "出典に書かれた価格"
+      }
+    ],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Watch LIFE NEWS",
+        "url": "https://www.powerwatch.jp/2026/12/15/d1-25/?utm_source=rss&utm_medium=rss&utm_campaign=d1-25"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-12-16T01:20:22+09:00"
+  },
+  {
+    "id": "4c80d67f-seiko-2026",
+    "watch_brand": "SEIKO",
+    "partner_brand": "特急",
+    "title": "特急 × SEIKO",
+    "summary": "特急とSEIKOのコラボです。65,780円。",
+    "models": [
+      {
+        "ref": "",
+        "price_jpy": 65780,
+        "detail": "出典に書かれた価格"
+      }
+    ],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Watch LIFE NEWS",
+        "url": "https://www.powerwatch.jp/2026/12/14/seiko_spacia-x/?utm_source=rss&utm_medium=rss&utm_campaign=seiko_spacia-x"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9scDZiNmQ1LVZicmc0TVdTT2I5QWRuNXhPTldiTmE0dmwzcmF0dkY4dkpVTVhyMHZpOVg5VFpWeDBFU213UW0zaDJvYllNNE4xTnlJVHVlWEM1RnZCaU1XcjFR?oc=5"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTWdQY1pEYnZyTFpsNDZSZjZwMFVMbEM5dlRLRDdLUWdwZ1N6NE5iemRZekQycGFiQlN5WFNQTzZLMmc0QWpOQ3NEcXZOTGxIaXBYSXJaaHl6R0MweU5HaVdyU3JBU0l1MHpkd3FsMklsSUVPQTRJMXVyTE12X2c5elBaVEhSOTlvMVNkVUJR?oc=5"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-12-16T01:20:23+09:00"
   }
 ]

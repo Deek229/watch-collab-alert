@@ -293,6 +293,10 @@
     "models": [
       {
         "ref": "GM-5600JB"
+      },
+      {
+        "ref": "GM-5600",
+        "price_jpy": 35200
       }
     ],
     "conditions": [],
@@ -301,11 +305,17 @@
       {
         "name": "Googleニュース",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xRDNHWGZyQ3N6Y0tZaF9GV3JyWGE2TGxPWUJFaXp6ZnZtOEVfbHpVZTZhVnlxLVRSNTV2QnlsY01aVUtrLVVQSjc1S1V5cS1hQmxKWDd2Zk1FbHBWNk1n?oc=5"
+      },
+      {
+        "name": "Watch LIFE NEWS",
+        "url": "https://www.powerwatch.jp/2026/12/16/gshock-89/?utm_source=rss&utm_medium=rss&utm_campaign=gshock-89"
       }
     ],
     "notified": false,
     "reminded": [],
-    "created_at": "2026-12-07T18:17:23+09:00"
+    "created_at": "2026-12-07T18:17:23+09:00",
+    "preorder_start": "2026-12-25",
+    "release_at": "2027-01-15"
   },
   {
     "id": "47642508-g-shock-2026",

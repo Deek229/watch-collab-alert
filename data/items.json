@@ -601,6 +601,10 @@
       {
         "name": "Googleニュース",
         "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5KRjhfTDhtQmxiN0pXaWprc2ZIeUJmaUp4eGhMalY3YUNJRUNZc1VtRWdRNEV2cW9DNjIzOUN3UGY0QlJIQTFUTGZGbFJSdw?oc=5"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKS0JkcGtyNkhRMUZaWE5qc0ltR0x5cmtPclhSU2RPNkFJdGZva24zc2tzRk5mT01RVHhxNm1LR2hEcG9JcVFaeUtTMkFSLTg?oc=5"
       }
     ],
     "notified": false,
@@ -727,10 +731,59 @@
       {
         "name": "Googleニュース",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92SXU5NENLYjFBYmd0VHFzSXloeXVSazRkZjlZeHE2MjRqV18tMkVoRm43aFdSdjdLWkpVQVdtWE9SSUNldzAxUzVPa1UwZzNiUHFkenZFaXhtU3pxWXhJ0gFkQVVfeXFMTkJoNHd4cktsVmZycmItZzdXeUtVR2VkMENJUDlvUEdNYUx1c2hfX2UxbXhkTjZMbHM4TW5jY2Y1TzdkSWh2d3NzNmlWb2pUM1NFMDVxNnR0WmZiY2tEOXpKc2Rwaw?oc=5"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vcmRXWlowZzRXanNvNnlaME03QmNaRVlaMnE2SWhhd3R3aFVDdjkxbFhIdENtbVFXZGo5Q0RRVzAzQTNrWmhRX25JQnZfYmVSR0dJRkQxNXhDQmVObjZJaGR0Y9IBaEFVX3lxTE5SUzFQY2k5Q3JSUm1jMmtWWURtUkJPOExrbm9UNXJQRlQ4NEtPSmRJSHJGM0swZVVfUWMwSVJYY0RqMjd2SXRrcUFOMjltOTVUUjB2c0lORFlmV3U2eUxvaDNnZUFnY2NH?oc=5"
       }
     ],
     "notified": false,
     "reminded": [],
     "created_at": "2026-12-17T11:56:45+09:00"
+  },
+  {
+    "id": "3-citizen-2026",
+    "watch_brand": "CITIZEN",
+    "partner_brand": "3万円台",
+    "title": "3万円台 × CITIZEN",
+    "summary": "3万円台とCITIZENのコラボです。37,400円。",
+    "models": [
+      {
+        "ref": "",
+        "price_jpy": 37400,
+        "detail": "出典に書かれた価格"
+      }
+    ],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Watch LIFE NEWS",
+        "url": "https://www.powerwatch.jp/2026/12/18/zeeda-3/?utm_source=rss&utm_medium=rss&utm_campaign=zeeda-3"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-12-19T10:48:58+09:00"
+  },
+  {
+    "id": "one-piece-heroines-seiko-2026",
+    "watch_brand": "SEIKO",
+    "partner_brand": "ONE PIECE HEROINES",
+    "title": "ONE PIECE HEROINES × SEIKO",
+    "summary": "ONE PIECE HEROINESとSEIKOのコラボです。先行予約は12月18日（金）・時刻は出典で確認。",
+    "models": [],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83YnRBY2lzLTNoSEFIbHB2X0pHX3hNazZTSHNyQ3ZrSTZ6elFXNlhtYjFhRzFuZmFnWGhwU2k1aFhUbDMyMkRsaWVsZWNjMDZrVzVidjJ3XzFCbWhfWFNTVGNB?oc=5"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-12-19T10:48:59+09:00",
+    "preorder_start": "2026-12-18"
   }
 ]

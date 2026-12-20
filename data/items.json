@@ -779,11 +779,34 @@
       {
         "name": "Googleニュース",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83YnRBY2lzLTNoSEFIbHB2X0pHX3hNazZTSHNyQ3ZrSTZ6elFXNlhtYjFhRzFuZmFnWGhwU2k1aFhUbDMyMkRsaWVsZWNjMDZrVzVidjJ3XzFCbWhfWFNTVGNB?oc=5"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tT2JiRW5wcGxmY1MyeEFRSFVzWnFOWjFkV284em1STTY1aU4tSkxzZ3J3ZFhOTEtDSEp4NlpuVHNLQjNHUG83Y2REakdJM0F4RTNFX25MbUFIcG9jWmRuYlJQbkRUWG10TkJj?oc=5"
       }
     ],
     "notified": false,
     "reminded": [],
     "created_at": "2026-12-19T10:48:59+09:00",
     "preorder_start": "2026-12-18"
+  },
+  {
+    "id": "type-r-casio-2026",
+    "watch_brand": "CASIO",
+    "partner_brand": "TYPE R",
+    "title": "TYPE R × CASIO",
+    "summary": "TYPE RとCASIOのコラボです。",
+    "models": [],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvLTVnMXNIMVdBd0I4YTNxM2JXcUlEVnFxMV9OSk83dG42RXhnRFdkTkZRX2hjMlp4d1pla2R0M3lFc3pXbXE0RUx6NUx5UE8zZzJoMQ?oc=5"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-12-20T10:34:36+09:00"
   }
 ]

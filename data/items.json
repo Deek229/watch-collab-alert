@@ -329,6 +329,10 @@
       {
         "name": "Googleニュース",
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5najJhLVRkSDZ0SFJTbXdZTHdvRWpfcVc5NEdVNEZQeTN1OXI4ZFdPaEJvcDYySXhKRDk2eU5EYTlHV2ktVHk5ZWdic0pZSGVB?oc=5"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYQUJMcTJ0SmJRZU1hOF8yQnNWcXgtLWhwbF9CeHpUWXpJWDNLbXlmNDVZMVRPb0laVzl2WEhOcDRTcWltemJsWUpWVkpxZ25ZWlRVNGtqeEE0eFk2bXdKWmJR?oc=5"
       }
     ],
     "notified": false,
@@ -787,6 +791,14 @@
       {
         "name": "Googleニュース",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tT2JiRW5wcGxmY1MyeEFRSFVzWnFOWjFkV284em1STTY1aU4tSkxzZ3J3ZFhOTEtDSEp4NlpuVHNLQjNHUG83Y2REakdJM0F4RTNFX25MbUFIcG9jWmRuYlJQbkRUWG10TkJj?oc=5"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kXzN0T2ptUGhjVFdHWWdLaUl4TmhoRkc5aGRsMHk2MkFUUktCenFQdGJ3UGlubklOOU9Wd2dyZDczQUR1VmJCYzNMOUpZTnNrV0RyLXlR?oc=5"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tQ3ZfeDR3cjZtcEl2UU5UQi1CS2poUjF2N0ROZzgyZkVWOXhma3JDWjlSVGhaZ25KSjVBaWN6NjFKSXBYeHFTMS1KdmMwUnZfWV9wMA?oc=5"
       }
     ],
     "notified": false,
@@ -837,5 +849,107 @@
     "notified": false,
     "reminded": [],
     "created_at": "2026-12-22T12:38:14+09:00"
+  },
+  {
+    "id": "sm-seiko-2027",
+    "watch_brand": "SEIKO",
+    "partner_brand": "SMインテグレート",
+    "title": "SMインテグレート × SEIKO",
+    "summary": "SMインテグレートとSEIKOのコラボです。61,050円。発売は1月15日（金）・時刻は出典で確認。",
+    "models": [
+      {
+        "ref": "",
+        "price_jpy": 61050,
+        "detail": "出典に書かれた価格"
+      }
+    ],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Watch LIFE NEWS",
+        "url": "https://www.powerwatch.jp/2026/12/23/seiko-339/?utm_source=rss&utm_medium=rss&utm_campaign=seiko-339"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-12-23T12:00:36+09:00",
+    "release_at": "2027-01-15"
+  },
+  {
+    "id": "j-balvin-g-shock-2026",
+    "watch_brand": "G-SHOCK",
+    "partner_brand": "J Balvin",
+    "title": "J Balvin × G-SHOCK",
+    "summary": "J BalvinとG-SHOCKのコラボです。",
+    "models": [],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE54eWRZVUQtQWx5M0lweGlLc05HUVBGZnpfNGVHX2sxS1dTQ3VxYjRKZktqOExheEpmV3ZEUVUyUnNxUDBBMnRVemtlS2E?oc=5"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-12-23T12:00:37+09:00"
+  },
+  {
+    "id": "type-r-edifice-2026",
+    "watch_brand": "EDIFICE",
+    "partner_brand": "ホンダTYPE R",
+    "title": "ホンダTYPE R × EDIFICE",
+    "summary": "ホンダTYPE RとEDIFICEのコラボです。",
+    "models": [],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWQ0ZOVG03c0JoU0h2ZEktci01UGpzNkQ1R1JmdVJrVXRiU0pSSWhSdFh0U3pKY1BnUkJsVVBjb3loSUNKeE96OHhuV3EtbWJhbnRB0gFYQVVfeXFMTjJQMDRQTVZlUjZrdmUybW4zOHV0eXV0aFByRmk2blRiYzhDamFuUk4yaEM3b2hJNFdFRkRIR09pM2h6Smd4TzA0RjZBSlNHcFFQdnVLTFZjTg?oc=5"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-12-23T12:00:38+09:00"
+  },
+  {
+    "id": "48458854-citizen-2026",
+    "watch_brand": "CITIZEN",
+    "partner_brand": "北欧、暮らしの道具店",
+    "title": "北欧、暮らしの道具店 × CITIZEN",
+    "summary": "北欧、暮らしの道具店とCITIZENのコラボです。",
+    "models": [],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLdVliRDF3SXNVd21ZaGZ3cUlmUjhuQ1VCdXdOT19pWl82ZWcweHBjazVZMWM2bDh1cWozLXNZM2l5WmdwVjZITlE0MW0tc3l0TjFzd0hPMjZnRFVLRksxR0hNcnJFbnFWT2RJ?oc=5"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-12-23T12:00:38+09:00"
+  },
+  {
+    "id": "27802466-edifice-2026",
+    "watch_brand": "EDIFICE",
+    "partner_brand": "ホンダ",
+    "title": "ホンダ × EDIFICE",
+    "summary": "ホンダとEDIFICEのコラボです。",
+    "models": [],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcjNCdlZFa0RDV21EZHROSzRsd3VTS3NDQ05UekY2UVV0YjVScmNXS19JVTQtQ0VIQnJ0bzNRSVJBVm1XSDlybkxub0tRbWJNS09SWHg4TjROOHVBWV9kWEZjRDhZbXJVUlE3SzJIYkc2dGEwamxsREJKd0p2TVk2ZXJIRWtSZmVmUmx4VUcweWY5ajNfbTZSdThpVQ?oc=5"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-12-23T12:00:40+09:00"
   }
 ]

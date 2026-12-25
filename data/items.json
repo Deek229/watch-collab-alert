@@ -951,6 +951,10 @@
       {
         "name": "Googleニュース",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ORjNkVW52Sm1kNlFFaUJnNlY1ZkJRWGljRlNSa1FHQ29QeXFZV2V3N1NKcUo0cDNJcXpUcHRYSWVITzNqXzJUbXZLNWk0OUxaOVpvbDRR?oc=5"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhRkl2VzdLRVdudV82alRKeHVibElaN3NnX2RzODVlZ0dJM3lqckk4WHQ3M3pUVTh0YUdtbHA1OFRrd1JHNHdlWUZ1YUNZYnZRR3ZNLVJwRjR6SE9IUUZyZUlULWpYMHFVdlRz?oc=5"
       }
     ],
     "notified": false,
@@ -975,5 +979,25 @@
     "notified": false,
     "reminded": [],
     "created_at": "2026-12-23T12:00:40+09:00"
+  },
+  {
+    "id": "b53c2de2-edifice-2026",
+    "watch_brand": "EDIFICE",
+    "partner_brand": "リーバイス®︎",
+    "title": "リーバイス®︎ × EDIFICE",
+    "summary": "リーバイス®︎とEDIFICEのコラボです。発売は12月24日（木）・時刻は出典で確認。",
+    "models": [],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "HOUYHNHNM",
+        "url": "https://www.houyhnhnm.jp/news/1200016/"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-12-25T11:51:25+09:00",
+    "release_at": "2026-12-24"
   }
 ]

@@ -381,7 +381,12 @@
     "summary": "HIDDENとG-SHOCKのコラボです。GM-2110HDN。",
     "models": [
       {
-        "ref": "GM-2110HDN"
+        "ref": "GM-2110HDN",
+        "price_jpy": 30800
+      },
+      {
+        "ref": "GM-2100",
+        "price_jpy": 66000
       }
     ],
     "conditions": [],
@@ -406,11 +411,20 @@
       {
         "name": "Googleニュース",
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qX2tCM205NkJZb3c3ZjlWaWd6OS1HYVlrTVdBblhWTEhjT3pNcG0tX0xYUk5fdW50ZkNSNzFkcENaZlVGeXZ5d1JLYXkzcWZK?oc=5"
+      },
+      {
+        "name": "Watch LIFE NEWS",
+        "url": "https://www.powerwatch.jp/2026/12/26/g-shock-95/?utm_source=rss&utm_medium=rss&utm_campaign=g-shock-95"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83elVZMzg3VnROSGhyNWczLWxTa25DdTRMYWZsSDREcklCYzFRVGNDejVYTWdfbi1ySzg3aHo1c2MyTlFUNFJDVC13TU94ME15bS1nc2NLNW5POWdh?oc=5"
       }
     ],
     "notified": false,
     "reminded": [],
-    "created_at": "2026-12-07T18:17:25+09:00"
+    "created_at": "2026-12-07T18:17:25+09:00",
+    "release_at": "2026-12-26"
   },
   {
     "id": "hotei-g-shock-gm-5600ht26-2026",
@@ -464,6 +478,10 @@
       {
         "name": "Watch LIFE NEWS",
         "url": "https://www.powerwatch.jp/2026/12/08/omegaswatch-9/?utm_source=rss&utm_medium=rss&utm_campaign=omegaswatch-9"
+      },
+      {
+        "name": "Watch LIFE NEWS",
+        "url": "https://www.powerwatch.jp/2026/12/25/moonphase-6/?utm_source=rss&utm_medium=rss&utm_campaign=moonphase-6"
       }
     ],
     "notified": false,

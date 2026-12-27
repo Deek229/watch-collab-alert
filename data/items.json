@@ -121,6 +121,17 @@
       {
         "ref": "GM-6900XG",
         "price_jpy": 39600
+      },
+      {
+        "ref": "GMC-2500",
+        "price_jpy": 20900
+      },
+      {
+        "ref": "GAC-2500",
+        "price_jpy": 49500
+      },
+      {
+        "ref": "DW-5000C"
       }
     ],
     "conditions": [],
@@ -136,12 +147,20 @@
       {
         "name": "特設ページ",
         "url": "https://gshock.casio.com/jp/contents/ambassador/xg/g-shock-xg-collab-vol2/"
+      },
+      {
+        "name": "公式の商品ページ",
+        "url": "https://www.casio.com/jp/watches/"
       }
     ],
     "sources": [
       {
         "name": "CASIO ニュースリリース",
         "url": "https://www.casio.co.jp/release/2026/1112-gm-6900xg/"
+      },
+      {
+        "name": "WATCHNAVI",
+        "url": "https://watchnavi.getnavi.jp/topics/164232"
       }
     ],
     "notified": false,
@@ -1017,5 +1036,28 @@
     "reminded": [],
     "created_at": "2026-12-25T11:51:25+09:00",
     "release_at": "2026-12-24"
+  },
+  {
+    "id": "hotei-g-shock-gm-5600ht26-2026",
+    "watch_brand": "G-SHOCK",
+    "partner_brand": "HOTEI",
+    "title": "HOTEI × G-SHOCK GM-5600HT26",
+    "summary": "HOTEIとG-SHOCKのコラボです。GM-5600HT26。",
+    "models": [
+      {
+        "ref": "GM-5600HT26"
+      }
+    ],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ybWtFMjFza2R3c3lUMTBLRjNieGx1TWNld25DbGpmSG5zYXMyQVZrSG92NUV5TXpaYnNycFc5OEpDc3ZrNzVTdg?oc=5"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2026-12-27T11:08:33+09:00"
   }
 ]

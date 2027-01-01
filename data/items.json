@@ -804,6 +804,10 @@
       {
         "name": "Googleニュース",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43QXV1RzNDMmZLRnNhcWNJWDRtMGR1YjVRMS1nUC15eXVzeDRkM3poOC00bjg2X3JSUFNyLUQ2QkNRVnNOQW9qSnAyNGVWRnQ2ZDBVMFczMXdROFRubDd3eU9QNA?oc=5"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoYlFReDB5X3J6LUZEcWdjbnNQUGVTbTZXb2dob0UzendnamhrUDlnRHN3Tm1wRUpfV2R1VFVPZklJWl9PRWZEckl3Y3d4elowbGVlSUR3aHd0TS1hMVFrQW5Daw?oc=5"
       }
     ],
     "notified": false,
@@ -1157,5 +1161,38 @@
     "notified": false,
     "reminded": [],
     "created_at": "2026-12-30T12:10:26+09:00"
+  },
+  {
+    "id": "5a20dc42-g-shock-dw-5600khki27-2027",
+    "watch_brand": "G-SHOCK",
+    "partner_brand": "葛飾北斎\"春",
+    "title": "葛飾北斎\"春 × G-SHOCK DW-5600KHKI27 DW-5600 DW-5600KHFM25 DW-5600KHSH25",
+    "summary": "葛飾北斎\"春とG-SHOCKのコラボです。DW-5600KHKI27、DW-5600、DW-5600KHFM25、DW-5600KHSH25、18,700円。",
+    "models": [
+      {
+        "ref": "DW-5600KHKI27",
+        "price_jpy": 18700
+      },
+      {
+        "ref": "DW-5600"
+      },
+      {
+        "ref": "DW-5600KHFM25"
+      },
+      {
+        "ref": "DW-5600KHSH25"
+      }
+    ],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Watch LIFE NEWS",
+        "url": "https://www.powerwatch.jp/2027/01/01/gshock-93/?utm_source=rss&utm_medium=rss&utm_campaign=gshock-93"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2027-01-01T12:26:24+09:00"
   }
 ]

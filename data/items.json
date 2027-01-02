@@ -712,6 +712,10 @@
       {
         "name": "Googleニュース",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTWdQY1pEYnZyTFpsNDZSZjZwMFVMbEM5dlRLRDdLUWdwZ1N6NE5iemRZekQycGFiQlN5WFNQTzZLMmc0QWpOQ3NEcXZOTGxIaXBYSXJaaHl6R0MweU5HaVdyU3JBU0l1MHpkd3FsMklsSUVPQTRJMXVyTE12X2c5elBaVEhSOTlvMVNkVUJR?oc=5"
+      },
+      {
+        "name": "Googleニュース",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9aM3BtZEM1dUdaT243ZTRjU0VYNmUyOGptMldpWkQ3MWZfcDc2MjNuc0lsX1JlN052Wlk3MGVmM3lob05WWHpUczRtZHIwSlhITWNGRFV0ZlR2cmJPV0JibHoyTWc?oc=5"
       }
     ],
     "notified": false,
@@ -1194,5 +1198,58 @@
     "notified": false,
     "reminded": [],
     "created_at": "2027-01-01T12:26:24+09:00"
+  },
+  {
+    "id": "8ff49942-seiko-2027",
+    "watch_brand": "SEIKO",
+    "partner_brand": "乗り物",
+    "title": "乗り物 × SEIKO",
+    "summary": "乗り物とSEIKOのコラボです。65,780円。",
+    "models": [
+      {
+        "ref": "",
+        "price_jpy": 65780,
+        "detail": "出典に書かれた価格"
+      }
+    ],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Watch LIFE NEWS",
+        "url": "https://www.powerwatch.jp/2027/01/02/seiko-340/?utm_source=rss&utm_medium=rss&utm_campaign=seiko-340"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2027-01-02T12:00:15+09:00"
+  },
+  {
+    "id": "92a12076-g-shock-gw-9503kj-2027",
+    "watch_brand": "G-SHOCK",
+    "partner_brand": "耐衝撃×光発電",
+    "title": "耐衝撃×光発電 × G-SHOCK GW-9503KJ GW-9500",
+    "summary": "耐衝撃×光発電とG-SHOCKのコラボです。GW-9503KJ、GW-9500、64,900円から。",
+    "models": [
+      {
+        "ref": "GW-9503KJ",
+        "price_jpy": 64900
+      },
+      {
+        "ref": "GW-9500",
+        "price_jpy": 132000
+      }
+    ],
+    "conditions": [],
+    "channels": [],
+    "sources": [
+      {
+        "name": "Watch LIFE NEWS",
+        "url": "https://www.powerwatch.jp/2027/01/01/gshock-94/?utm_source=rss&utm_medium=rss&utm_campaign=gshock-94"
+      }
+    ],
+    "notified": false,
+    "reminded": [],
+    "created_at": "2027-01-02T12:00:17+09:00"
   }
 ]
